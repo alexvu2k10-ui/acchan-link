@@ -1,0 +1,10 @@
+{
+  "routes": [
+    { "src": "/", "dest": "/api/share" },
+    { "src": "/index\\.html", "dest": "/api/share" },
+    { "src": "/logo\\.png", "headers": { "Cache-Control": "public, max-age=86400" }, "continue": true }
+  ],
+  "functions": {
+    "api/share.js": { "includeFiles": "index.html", "maxDuration": 10 }
+  }
+}
